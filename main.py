@@ -2,8 +2,9 @@
 
 A one-line review of the writer's own 2026. A year of therapy taught
 boundaries at full price; the first person asked whether they were
-working was the ex they were built for, texted at 2 a.m. The program
-writes that two-star review to /output/entry.txt.
+working was the ex they were built for, texted at 2 a.m. Two stars,
+not one: the boundaries exist, they just failed their first inspection.
+The program writes that two-star review to /output/entry.txt.
 """
 
 import os
